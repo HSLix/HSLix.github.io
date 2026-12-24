@@ -10,7 +10,7 @@ categories:
   - 基础算法精讲-学习记录
 series:
   - 基础算法精讲-学习记录
-hide: false
+hide: true
 ---
 
 # 视频学习记录
